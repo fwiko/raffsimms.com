@@ -1,0 +1,78 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100dvh;
+  margin: 0;
+  padding: 0.5rem;
+  background: #f7f5f0;
+  color: #111;
+  font-family: Helvetica, Arial, sans-serif;
+
+  display: grid;
+  place-items: center start;
+}
+
+.container {
+  width: min(100%, 40rem);
+  margin-inline: auto;
+  text-align: left;
+}
+
+h1 {
+  margin: 0;
+  font-family: 'Roboto Slab', serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.title {
+  margin: 0.85rem 0 0;
+  color: #777;
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+.team {
+  white-space: nowrap;
+}
+
+.team-name {
+  color: #d71920;
+  font-family: 'Roboto Slab', serif;
+  font-size: 0.88em;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.links {
+  display: flex;
+  justify-content: flex-start;
+  gap: 1.15rem;
+  margin-top: 1.2rem;
+}
+
+.links a {
+  color: #666;
+  font-size: 1rem;
+  text-decoration: none;
+  border-bottom: 0.0625rem solid #aaa;
+  padding-bottom: 0.125rem;
+}
+
+.links a:hover {
+  color: #666;
+  border-color: #666;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .container {
+    animation: none;
+  }
+}
